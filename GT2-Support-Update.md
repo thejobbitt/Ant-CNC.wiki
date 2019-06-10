@@ -5,5 +5,5 @@ Here is a standard sized 3mm washer.
 And this is the outer race measurements on the GT2 16T.
 ![OD Size](https://github.com/thejobbitt/Ant-CNC/blob/master/images/wiki/outer_race_GT2_16T.jpg)
 Because of the 7mm OD of the washer this will render the bearing in the pulley useless. So ditch the washers and add cones to the printed parts.
-![GT2 Support i2](https://github.com/thejobbitt/Ant-CNC/blob/master/images/wiki/GT2 Pulley Support Assembly v5.png)
+![GT2 Support i2](https://github.com/thejobbitt/Ant-CNC/blob/master/images/wiki/GT2%20Pulley%20Support%20Assembly%20v5.png)
 

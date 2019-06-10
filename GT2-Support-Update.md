@@ -1,0 +1,1 @@
+With the GT2 16 Tooth idle pulleys the 3m washer touches both sides of the bearing race causing drag.
